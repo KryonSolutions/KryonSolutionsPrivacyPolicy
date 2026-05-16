@@ -1,0 +1,22 @@
+{
+  "$schema": "./apps.schema.json",
+  "_comment": "Central registry of apps. To add a new app: (1) append an entry here, (2) create apps/<slug>/{index.html, PrivacyPolicy.html, Support.html}, (3) add a matching .link-card to index.html.",
+  "publisher": {
+    "name": "Kryon Solutions",
+    "contact": "kryonsolutions@yandex.com",
+    "country": "Russian Federation",
+    "developer": "Denis Valerievich Maslakov"
+  },
+  "apps": [
+    {
+      "slug": "coloringkeeper",
+      "name": "ColoringKeeper",
+      "icon": "🎨",
+      "tagline": "Match coloring-page colors to your pen palette",
+      "platforms": ["iOS", "Android"],
+      "contact": "kryonsolutions@yandex.com",
+      "policy": "apps/coloringkeeper/PrivacyPolicy.html",
+      "support": "apps/coloringkeeper/Support.html"
+    }
+  ]
+}

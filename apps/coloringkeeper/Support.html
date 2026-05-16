@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Support — ColoringKeeper</title>
+  <link rel="stylesheet" href="../../assets/styles.css" />
+</head>
+<body class="doc">
+  <p class="breadcrumb"><a href="../../">Kryon Solutions</a> / <a href="./">ColoringKeeper</a> / Support</p>
+
+  <p class="lang-switch"><a href="#ru">Русская версия ниже ↓</a></p>
+
+  <h1 id="en">Support</h1>
+  <p class="subtitle">ColoringKeeper — Pen palette &amp; color matching</p>
+
+  <hr class="divider" />
+
+  <h2>Contact Us</h2>
+  <div class="contact-box">
+    <p>If you have questions, feedback, or need help with the app, please email us at:</p>
+    <p><a href="mailto:kryonsolutions@yandex.com">kryonsolutions@yandex.com</a></p>
+    <p>We typically respond within 48 hours. When reporting a bug, please include your device model,
+       OS version, and the app version (visible in Settings).</p>
+  </div>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h2>What does ColoringKeeper do?</h2>
+  <p>
+    ColoringKeeper helps you build a personal palette of your pens / markers and then, given a photo
+    of a coloring page, find the closest matching pen for any spot you tap — or automatically
+    recognize the full list of pens you'd need to color the picture.
+  </p>
+
+  <h2>Where is my data stored?</h2>
+  <p>
+    All your data — palette, saved projects, photo thumbnails, optional photo originals, and
+    settings — is stored exclusively on your device. The palette and project records live in a local
+    SQLite database; project images live in the App's private files directory. Nothing is sent to
+    any server. The App is fully offline.
+  </p>
+
+  <h2>How do I add pens to my palette?</h2>
+  <p>
+    Open the <strong>Add</strong> tab → pick a photo of your pen swatch (or any image with the color
+    you want to capture) → tap on the colored spot → adjust the averaging radius (1/3/5/9/15 px) if
+    you want a smoother sample → save with a name. The color is converted to LAB internally so it
+    matches well across different lighting conditions.
+  </p>
+
+  <h2>How does "Match" work?</h2>
+  <p>
+    Open the <strong>Match</strong> tab → pick a photo of your coloring page. Tap any spot — the App
+    shows the top-5 closest pens from your palette with a quality label (Very close / Good /
+    Noticeable difference / Weak match). You can also tap <em>"Recognize all colors"</em> to get a
+    list of every distinct color in the picture, mapped to your palette, with the percentage of the
+    image each one covers.
+  </p>
+
+  <h2>How do I delete my data?</h2>
+  <ul>
+    <li>Delete a single pen — long-press the pen in <strong>My Palette</strong>.</li>
+    <li>Delete a single project — open it from <strong>Projects</strong> and use the delete button.</li>
+    <li>Clear the entire palette — Settings → <em>"Clear palette"</em>.</li>
+    <li>Free up space by deleting only saved photo originals (keeping thumbnails and project records) —
+        Settings → <em>"Delete original photos"</em>.</li>
+    <li>Uninstall the app to remove everything, including the database and all images.</li>
+  </ul>
+
+  <h2>Can I back up or move my palette to another device?</h2>
+  <p>
+    Yes. In Settings you can <strong>export</strong> your palette as a JSON file (save it via the
+    system share sheet — to Files, Drive, email, etc.) and <strong>import</strong> it on another
+    device. Import supports two modes: <em>merge</em> (your existing pens are kept, new ones are
+    added) and <em>replace</em> (the old palette is wiped before import). Saved projects are not
+    included in the JSON export at the moment.
+  </p>
+
+  <h2>Why does my matched color sometimes look "off"?</h2>
+  <p>
+    Color sampling depends heavily on the photo: shadows, glare from glossy paper, low light, or
+    yellow-ish indoor lighting all shift the apparent RGB. Try these:
+  </p>
+  <ul>
+    <li>Take the photo in even, neutral daylight, perpendicular to the page.</li>
+    <li>Increase the sampling radius (5–9 px) — averaging a small area is more stable than a single pixel.</li>
+    <li>In Settings, switch the comparison algorithm to <strong>CIEDE2000</strong> — it's slower
+        but matches human color perception more accurately than the default DeltaE76.</li>
+  </ul>
+
+  <h2>Can I use it on multiple devices?</h2>
+  <p>
+    There is no cloud sync at the moment. Your palette and projects live only on the device where
+    you created them. You can move the palette between devices via the JSON export / import flow
+    described above.
+  </p>
+
+  <h2>Does ColoringKeeper need an internet connection?</h2>
+  <p>
+    No. The App is fully offline and never makes network requests. You can use it in airplane mode.
+  </p>
+
+  <h2>Does the App access my camera or my whole photo library?</h2>
+  <p>
+    No camera access at all. For the photo library, the App uses the system photo picker — it only
+    receives the single image you explicitly choose, not the whole library. All processing happens
+    locally on your device.
+  </p>
+
+  <h2>Privacy</h2>
+  <p>
+    ColoringKeeper does not collect any personal data and has no analytics. For full details, see
+    our <a href="PrivacyPolicy.html">Privacy Policy</a>.
+  </p>
+
+  <hr class="divider" />
+  <p class="lang-switch"><a href="#en">↑ English version above</a></p>
+
+  <h1 id="ru">Поддержка</h1>
+  <p class="subtitle">ColoringKeeper — палитра ручек и подбор цветов</p>
+
+  <hr class="divider" />
+
+  <h2>Свяжитесь с нами</h2>
+  <div class="contact-box">
+    <p>Если у вас есть вопросы, отзывы или нужна помощь с приложением, напишите нам:</p>
+    <p><a href="mailto:kryonsolutions@yandex.com">kryonsolutions@yandex.com</a></p>
+    <p>Мы обычно отвечаем в течение 48 часов. При сообщении об ошибке, пожалуйста, укажите модель
+       устройства, версию ОС и версию приложения (видна в Настройках).</p>
+  </div>
+
+  <h2>Часто задаваемые вопросы</h2>
+
+  <h2>Что делает ColoringKeeper?</h2>
+  <p>
+    ColoringKeeper помогает собрать персональную палитру ваших ручек / маркеров и затем, по
+    фотографии раскраски, подобрать ближайшую ручку для любой точки, на которую вы нажмёте,
+    или автоматически распознать полный список ручек, нужных для раскрашивания картинки.
+  </p>
+
+  <h2>Где хранятся мои данные?</h2>
+  <p>
+    Все ваши данные — палитра, сохранённые проекты, миниатюры фото, опциональные оригиналы фото
+    и настройки — хранятся исключительно на вашем устройстве. Палитра и записи проектов лежат
+    в локальной базе SQLite; изображения проектов — в приватном каталоге приложения. Ничего
+    не отправляется на серверы. Приложение полностью оффлайн.
+  </p>
+
+  <h2>Как добавить ручки в палитру?</h2>
+  <p>
+    Откройте вкладку <strong>«Добавить»</strong> → выберите фото со свотчем ручки (или любое
+    изображение с нужным цветом) → нажмите на цветную точку → при необходимости измените радиус
+    усреднения (1/3/5/9/15 px) для более плавного семпла → сохраните с названием. Внутри цвет
+    переводится в LAB, чтобы подбор хорошо работал при разном освещении.
+  </p>
+
+  <h2>Как работает «Подобрать»?</h2>
+  <p>
+    Откройте вкладку <strong>«Подобрать»</strong> → выберите фото раскраски. Нажмите на любую
+    точку — приложение покажет топ-5 ближайших ручек из вашей палитры с ярлыком качества
+    («Очень близко» / «Хорошее совпадение» / «Похоже, но заметно отличается» / «Слабое совпадение»).
+    Также есть кнопка <em>«Распознать все цвета»</em>, которая возвращает список всех различимых
+    цветов на картинке, привязанных к вашей палитре, с процентом площади на каждый.
+  </p>
+
+  <h2>Как удалить мои данные?</h2>
+  <ul>
+    <li>Удалить отдельную ручку — долгий тап по ручке в <strong>«Моей палитре»</strong>.</li>
+    <li>Удалить отдельный проект — откройте его из <strong>«Проектов»</strong> и нажмите «Удалить».</li>
+    <li>Очистить всю палитру — Настройки → <em>«Очистить палитру»</em>.</li>
+    <li>Освободить место, удалив только сохранённые оригиналы фото (миниатюры и записи проектов
+        останутся) — Настройки → <em>«Удалить оригиналы фото»</em>.</li>
+    <li>Удалите приложение, чтобы стереть всё, включая базу и все изображения.</li>
+  </ul>
+
+  <h2>Можно ли сделать резервную копию и перенести палитру на другое устройство?</h2>
+  <p>
+    Да. В Настройках можно <strong>экспортировать</strong> палитру в JSON (отправить через системное
+    меню «Поделиться» — в Files, Диск, почту и т. д.) и <strong>импортировать</strong> на другом
+    устройстве. Импорт поддерживает два режима: <em>merge</em> (существующие ручки сохраняются,
+    добавляются новые) и <em>replace</em> (старая палитра удаляется перед импортом). Сохранённые
+    проекты в JSON-экспорт сейчас не входят.
+  </p>
+
+  <h2>Почему подобранный цвет иногда выглядит «не тем»?</h2>
+  <p>
+    Семплирование цвета сильно зависит от фотографии: тени, блики на глянцевой бумаге, слабое
+    освещение или жёлтое домашнее освещение смещают видимый RGB. Что помогает:
+  </p>
+  <ul>
+    <li>Снимайте при ровном нейтральном дневном свете, перпендикулярно странице.</li>
+    <li>Увеличьте радиус семплирования (5–9 px) — усреднение по небольшой области стабильнее,
+        чем один пиксель.</li>
+    <li>В Настройках переключите алгоритм сравнения на <strong>CIEDE2000</strong> — он медленнее,
+        но точнее соответствует человеческому восприятию цвета, чем DeltaE76 по умолчанию.</li>
+  </ul>
+
+  <h2>Можно ли использовать на нескольких устройствах?</h2>
+  <p>
+    Облачной синхронизации сейчас нет. Палитра и проекты живут только на том устройстве,
+    где они созданы. Палитру между устройствами можно переносить через экспорт / импорт JSON,
+    описанный выше.
+  </p>
+
+  <h2>Нужен ли ColoringKeeper интернет?</h2>
+  <p>
+    Нет. Приложение полностью оффлайн и не делает никаких сетевых запросов. Можно использовать
+    в авиарежиме.
+  </p>
+
+  <h2>Приложение имеет доступ к камере или ко всей моей галерее?</h2>
+  <p>
+    Доступа к камере нет вообще. К галерее приложение обращается через системный пикер фотографий —
+    в приложение попадает только то изображение, которое вы явно выбрали, а не вся галерея.
+    Вся обработка идёт локально на вашем устройстве.
+  </p>
+
+  <h2>Конфиденциальность</h2>
+  <p>
+    ColoringKeeper не собирает никаких персональных данных и не имеет аналитики. Подробнее —
+    в <a href="PrivacyPolicy.html">Политике конфиденциальности</a>.
+  </p>
+
+  <hr class="divider" />
+  <p style="text-align:center;"><a href="./">← Back to ColoringKeeper / Вернуться</a></p>
+</body>
+</html>
